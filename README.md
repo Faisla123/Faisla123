@@ -1,4 +1,4 @@
-<img src="assets/hero.gif" alt="Slideshow of screenshots: ChatPDF, Copy Store, Stich Clothing and LolPDF" width="100%">
+<img src="hero.gif" alt="Slideshow of screenshots: ChatPDF, Copy Store, Stich Clothing and LolPDF" width="100%">
 
 ## Faisal Khan
 
@@ -21,8 +21,8 @@ Locations: Delhi, Noida, Bangalore, Pune, Hyderabad, Lucknow, remote.
 
 **Also:** 350+ LeetCode problems. 3rd place, WebWeaver Hackathon 2023. Learning FastAPI. Older code: [Prodigo](https://github.com/Faisla123/Prodigo), [Web-Weavers](https://github.com/Faisla123/Web-Weavers).
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/snake-d.svg"><img alt="Snake animation eating my contribution graph" src="assets/snake-l.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="snake-d.svg"><img alt="Snake animation eating my contribution graph" src="snake-l.svg" width="100%"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-d.svg"><img alt="GitHub activity: 64 contributions in the last 12 months, 44 public commits, 15 public repositories, 2 pull requests" src="assets/stats-l.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="stats-d.svg"><img alt="GitHub activity: 64 contributions in the last 12 months, 44 public commits, 15 public repositories, 2 pull requests" src="stats-l.svg" width="100%"></picture>
 
 <img alt="Profile views" src="https://komarev.com/ghpvc/?username=Faisla123&style=flat-square&label=profile+views">
